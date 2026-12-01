@@ -16,7 +16,7 @@ app.get('/', (req, res) => {
 app.get('/api/saludo/:nombre', (req, res) => {
   const { nombre } = req.params;
   res.json({
-    mensaje: `Hola, ${nombre}!`
+    mensaje: `Hola, ${nombre}! Saludos desde Azure`
   });
 });
 
